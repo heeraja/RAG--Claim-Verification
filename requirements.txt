@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+sentence-transformers
+rank-bm25
+scikit-learn
+numpy
+pandas
+matplotlib
+scipy
+nltk
